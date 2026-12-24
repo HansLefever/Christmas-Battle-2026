@@ -20,11 +20,11 @@ const firebaseConfig={apiKey:"AIzaSyBXXGeWCoo3QobvHLV_88GVjwJWnFk5sgY",authDomai
 const db=getFirestore(initializeApp(firebaseConfig)),$=id=>document.getElementById(id),root=doc(db,"christmasBattle2026","spel"),peopleRef=collection(db,"christmasBattle2026","spel","deelnemers"),votesRef=collection(db,"christmasBattle2026","spel","stemmen");
 const who=[ "Sinterklaas","Marie Verhulst","Cristiano Ronaldo","Spiderman","Ran Ran – de reuzenpanda van Pairi Daiza" ];
 const identityImages=[
- {url:"images/Foto-1.jpg",alt:"Foto 1 – Sinterklaas",credit:"Vervang images/foto-1.jpg door je eigen afbeelding.",source:null},
- {url:"images/Foto-2.jpg",alt:"Foto 2 – Marie Verhulst",credit:"Vervang images/foto-2.jpg door je eigen afbeelding.",source:null},
- {url:"images/Foto-3.jpg",alt:"Foto 3 – Cristiano Ronaldo",credit:"Vervang images/foto-3.jpg door je eigen afbeelding.",source:null},
- {url:"images/Foto-4.jpg",alt:"Foto 4 – Spider-Man",credit:"Vervang images/foto-4.jpg door je eigen afbeelding.",source:null},
- {url:"images/Foto-5.jpg",alt:"Foto 5 – Ran Ran",credit:"Vervang images/foto-5.jpg door je eigen afbeelding.",source:null}
+ {url:"images/Foto-1.jpg",alt:"Foto 1 – Sinterklaas",credit:"Foto-1.jpg",source:null},
+ {url:"images/Foto-2.jpg",alt:"Foto 2 – Marie Verhulst",credit:"Foto-2.jpg",source:null},
+ {url:"images/Foto-3.jpg",alt:"Foto 3 – Cristiano Ronaldo",credit:"Foto-3.jpg",source:null},
+ {url:"images/Foto-4.jpg",alt:"Foto 4 – Spider-Man",credit:"Foto-4.jpg",source:null},
+ {url:"images/Foto-5.jpg",alt:"Foto 5 – Ran Ran",credit:"Foto-5.jpg",source:null}
 ];
 const hints=[{name:"Home Alone",cat:"Film"},{name:"Expeditie Robinson",cat:"TV"},{name:"Jommeke",cat:"Stripverhalen (boek)"},{name:"Men moet het ijzer smeden als het heet is.",cat:"Spreekwoord / gezegde"},{name:"Thriller – Michael Jackson",cat:"Lied / muziek"}];
 const rules="Je mag niet praten. Je mag niet schrijven. Je mag geen geluidseffecten gebruiken. Je mag geen voorwerpen gebruiken of ernaar wijzen. Oorlel trekken = klinkt als; naar persoon wijzen = persoon geraden; vingers omhoog = aantal woorden; vingers op bovenarm = aantal lettergrepen; vingers op arm en wijzen = welke lettergreep.";
