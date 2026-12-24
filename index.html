@@ -16,7 +16,7 @@
 <script type="module">
 import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import{getFirestore,doc,setDoc,onSnapshot,collection,serverTimestamp,deleteDoc}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-const firebaseConfig={apiKey:"AIzaSyBGax9UaNq973heNW0cuAOiRl_k-ToNpZU",authDomain:"echt-of-fake.firebaseapp.com",projectId:"echt-of-fake",storageBucket:"echt-of-fake.firebasestorage.app",messagingSenderId:"709549594058",appId:"1:709549594058:web:cc45c8c489d28bcf22eb33"};
+const firebaseConfig={apiKey:"AIzaSyBXXGeWCoo3QobvHLV_88GVjwJWnFk5sgY",authDomain:"christmas-battle-2026-b8512.firebaseapp.com",projectId:"christmas-battle-2026-b8512",storageBucket:"christmas-battle-2026-b8512.firebasestorage.app",messagingSenderId:"1004927135977",appId:"1:1004927135977:web:4b8c799c18f1d75e0d8078"};
 const db=getFirestore(initializeApp(firebaseConfig)),$=id=>document.getElementById(id),root=doc(db,"christmasBattle2026","spel"),peopleRef=collection(db,"christmasBattle2026","spel","deelnemers"),votesRef=collection(db,"christmasBattle2026","spel","stemmen");
 const who=[ "Sinterklaas","Marie Verhulst","Cristiano Ronaldo","Spiderman","Ran Ran – de reuzenpanda van Pairi Daiza" ];
 const hints=[{name:"Home Alone",cat:"Film"},{name:"Expeditie Robinson",cat:"TV"},{name:"Jommeke",cat:"Stripverhalen (boek)"},{name:"Men moet het ijzer smeden als het heet is.",cat:"Spreekwoord / gezegde"},{name:"Thriller – Michael Jackson",cat:"Lied / muziek"}];
